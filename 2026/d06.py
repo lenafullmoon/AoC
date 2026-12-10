@@ -31,3 +31,4 @@ if __name__ == '__main__':
         center = (grid[path1].intersection(grid[path2]) - closed_off).pop()
         closed_off = closed_off.union(grid[path1]).union(grid[path2])
     print(center)
+
